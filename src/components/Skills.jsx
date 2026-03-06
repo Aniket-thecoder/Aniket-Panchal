@@ -1,52 +1,34 @@
 import React from "react";
-import java from '../../public/java.png'
-import HTML from '../../public/HTML.png'
-import css from '../../public/css.png'
-import javaScript from '../../public/javaScript.jpg'
-import Python from '../../public/Python.jpg'
-import Tailwind from '../../public/Tailwind.png'
-import nodejs from '../../public/nodejs.png'
-import EX from '../../public/EX.png'
-import mysql from '../../public/mysql.jpg'
-import mongodb from '../../public/mongodb.jpg'
-import react from '../../public/React.png'
-import VS from '../../public/VS.png'
-import Excel from '../../public/Excel.png'
-import PW from '../../public/PW.jpg'
-import Git from '../../public/Git.png'
-import GitHub from '../../public/GitHub.png'
-import Canva from '../../public/Canva.png'
-import Figma from '../../public/Figma.png'
-import PostMan from '../../public/PostMan.png'
-// Skills डेटा
+
+// Skills Data
 const skills = {
-  "Languages </>": [
-    { name: "Java", img: java },
-    { name: "Python", img: Python },
-    { name: "HTML", img: HTML },
-    { name: "CSS", img: css },
-    { name: "JavaScript", img: javaScript },
-  ],
-  "Frameworks ⚛️": [
-    { name: "React", img: react },
-    { name: "Tailwind", img: Tailwind },
-    { name: "Express.js", img: EX },
-    { name: "Node.js", img: nodejs },
-  ],
-  "Database 🗄️": [
-    { name: "MySQL", img: mysql },
-    { name: "Mongoose", img: mongodb },
-  ],
-  "Tools 🛠️": [
-    { name: "VS Code", img: VS },
-    { name: "Excel", img: Excel },
-    { name: "PowerPoint", img: PW },
-    { name: "Git", img: Git },
-    { name: "GitHub", img: GitHub },
-    { name: "Canva", img: Canva },
-    { name: "Figma", img: Figma },
-    { name: "Post Man", img: PostMan },
-  ],
+"Languages </>": [
+{ name: "Java", img: "/java.png" },
+{ name: "Python", img: "/Python.jpg" },
+{ name: "HTML", img: "/HTML.png" },
+{ name: "CSS", img: "/css.png" },
+{ name: "JavaScript", img: "/javaScript.jpg" },
+],
+"Frameworks ⚛️": [
+{ name: "React", img: "/React.png" },
+{ name: "Tailwind", img: "/Tailwind.png" },
+{ name: "Express.js", img: "/EX.png" },
+{ name: "Node.js", img: "/nodejs.png" },
+],
+"Database 🗄️": [
+{ name: "MySQL", img: "/mysql.jpg" },
+{ name: "Mongoose", img: "/mongodb.jpg" },
+],
+"Tools 🛠️": [
+{ name: "VS Code", img: "/VS.png" },
+{ name: "Excel", img: "/Excel.png" },
+{ name: "PowerPoint", img: "/PW.jpg" },
+{ name: "Git", img: "/Git.png" },
+{ name: "GitHub", img: "/GitHub.png" },
+{ name: "Canva", img: "/Canva.png" },
+{ name: "Figma", img: "/Figma.png" },
+{ name: "Post Man", img: "/PostMan.png" },
+],
 };
 
 export default function Skills() {
